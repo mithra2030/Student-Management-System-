@@ -1,0 +1,42 @@
+# Student Management System – Java (Task 5)
+
+## 📌 Description
+This project is a simple Student Management System developed using Java.  
+It allows users to add, view, search, and delete student records using a menu-driven approach.
+
+## 🚀 Features
+- Add student details
+- View all students
+- Search student by ID
+- Delete student record
+- Input validation
+- Menu-driven program
+
+## 🛠 Technologies Used
+- Java
+- OOPS Concepts
+- ArrayList
+- Scanner Class
+
+## 📂 Project Structure
+Student-Management-System-Java  
+│  
+├── StudentManagementSystem.java  
+├── README.md  
+
+## ▶ How to Run
+1. Open the project in VS Code
+2. Compile:
+   javac StudentManagementSystem.java
+3. Run:
+   java StudentManagementSystem
+
+## 🧠 Concepts Used
+- Classes and Objects
+- Encapsulation
+- ArrayList
+- Loops
+- Conditional Statements
+
+## 👩‍💻 Author
+Mithra
